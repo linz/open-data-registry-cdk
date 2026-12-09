@@ -32,6 +32,11 @@ The base open data registry infrastructure contains the following infrastructure
 - S3 Bucket `s3://nz-coastal` - Dataset Bucket where the Coastal Elevation is to be stored. It is publicly readable.
 - SNS Topic `nz-coastal-object_created` - AWS S3 `OBJECT_CREATED` events for the `nz-coastal` bucket are emitted from the Amazon Simple Notification Service (SNS).
 
+### Bathymetry
+
+- S3 Bucket `s3://nz-bathymetry` - Dataset Bucket where the Bathymetry is to be stored. It is publicly readable.
+- SNS Topic `nz-bathymetry-object_created` - AWS S3 `OBJECT_CREATED` events for the `nz-bathymetry` bucket are emitted from the Amazon Simple Notification Service (SNS).
+
 ### Topography
 
 - S3 Bucket `s3://nz-topography` - Dataset Bucket where the topography vector tile open data is to be stored. It is publicly readable.
