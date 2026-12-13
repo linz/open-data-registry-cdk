@@ -16,9 +16,9 @@
     "test": "node --test 'src/**/*.test.ts'"
   },
   "devDependencies": {
-    "@linzjs/cdk-tags": "^1.20.1",
+    "@linzjs/cdk-tags": "^1.21.0",
     "@linzjs/style": "^6.1.1",
-    "@types/node": "^24.11.0",
+    "@types/node": "^24.19.4",
     "aws-cdk": "^2.1149.0",
     "aws-cdk-lib": "^2.278.0",
     "constructs": "^10.2.69",
