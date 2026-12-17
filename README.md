@@ -70,7 +70,7 @@ This EKS Cluster has been given access to assume a role `role/DataMaintainer` in
 
 The infrastructure in this repository is managed with [AWS CDK](https://github.com/aws/aws-cdk).
 
-To deploy, [NodeJs](https://nodejs.org/en) >=24.11 is needed.
+To deploy, [NodeJs](https://nodejs.org/en) >=26.15 is needed.
 
 Install dependencies
 
