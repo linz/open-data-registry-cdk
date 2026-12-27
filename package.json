@@ -19,7 +19,7 @@
     "@linzjs/cdk-tags": "^1.21.0",
     "@linzjs/style": "^6.1.1",
     "@types/node": "^26.6.12",
-    "aws-cdk": "^2.1149.0",
+    "aws-cdk": "^2.1150.0",
     "aws-cdk-lib": "^2.279.0",
     "constructs": "^10.2.69",
     "typescript": "^7.0.2"
